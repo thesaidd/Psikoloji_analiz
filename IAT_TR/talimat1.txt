@@ -1,0 +1,8 @@
+Yukarıdaki kategorilere uyan kelkimeler ekranın ortasında birer birer gösterilecektir. 
+Gösterilen kelime soldaki kategoriye uygunsa soldaki tuşa (E tuşu); sağdaki kategoriye uygunsa sağdaki tuşa (U tuşu) basınız. 
+Kelimeler sadece bir kategoriye aittir. Eğer bir hata yaparsanız ekranda X harfi gözükecektir. 
+Hatayı düzeltmek için diğer tuşa (Örn. "U" tuşuna bastıysanız "E tuşuna) basmanız gerekmektedir. 
+Bu zamanlı bir görevdir. Mümkün olduğunca HIZLI ve AZ HATA yaparak görevi tamamlayınız. 
+Çok yavaş olmanız veya çok yanlış yapmanız durumunda sonuçlar yorumlanamayacaktır. 
+Bu görevin yaklaşık 5 dakika sürmesi beklenmektedir. 
+Başlamak için BOŞLUK tuşuna basınız.

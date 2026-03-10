@@ -1,0 +1,3 @@
+4 kategori yeni bir düzende gösterilmektedir. Her kelimenin sadece bir kategoriye ait olduğunu unutmayınız.
+Sol tuş (E) ve Sağ tuşu (U) kategorilendirme için kullanınız ve hata yaptığınızda diğer tuşa basınız.
+Olabildiğince HIZLI olunuz.

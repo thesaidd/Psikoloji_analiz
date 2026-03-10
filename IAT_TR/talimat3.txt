@@ -1,0 +1,5 @@
+Yukarıda 4 kategorinin bir arada olduğu gözükmektedir. 
+Her kelimenin sadece bir kategoriye ait olduğunu unutmayınız. 
+Kelime ve kategorilerin yeşil ve beyaz yazılması uygun kategoriyi bulmanıza yardım edebilir. 
+Sol tuş (E) ve Sağ tuşu (U) kategorilendirme için kullanınız, ve hata yaptığınızda diğer tuşa basınız.
+Olabildiğince HIZLI olunuz.

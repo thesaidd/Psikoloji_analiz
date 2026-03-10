@@ -1,0 +1,54 @@
+
+
+Tarih:	Tue Mar 10 14:59:27 2026
+ID NO:	1  (TEK)
+RUMUZ:	
+GRUP ID:	
+TEST:	TÜRK-KÜRT
+TM:	tm1.txt
+TM POZISYON:	1
+MAKSiMUM BEKLEME:	4 sn
+IAT VERiLERi
+
+
+********iSiM BLOGU-2********
+
+
+Tarih:	Tue Mar 10 15:31:06 2026
+ID NO:	1 (TEK)
+RUMUZ:	 
+GRUP ID:	
+TEST:	TÜRK-KÜRT
+TM:	tm1.txt
+TM POZISYON:	1
+MAKSiMUM BEKLEME:	4 sn
+IAT VERiLERi
+
+
+********iSiM BLOGU-2********
+
+
+Tarih:	Tue Mar 10 15:31:26 2026
+ID NO:	1  (TEK)
+RUMUZ:	
+GRUP ID:	
+TEST:	TÜRK-SURÄ°YELÄ°
+TM:	tm2_1.txt
+TM POZISYON:	1
+MAKSiMUM BEKLEME:	4 sn
+IAT VERiLERi
+
+
+
+Tarih:	Tue Mar 10 15:48:21 2026
+ID NO:	1  (TEK)
+RUMUZ:	
+GRUP ID:	
+TEST:	TÜRK-SURÄ°YELÄ°
+TM:	tm1.txt
+TM POZISYON:	1
+MAKSiMUM BEKLEME:	4 sn
+IAT VERiLERi
+
+
+********iSiM BLOGU-2********

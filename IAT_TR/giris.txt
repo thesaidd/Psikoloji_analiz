@@ -1,0 +1,3 @@
+Bu çalışma Abdullah Gül Üniversitesi tarafından yürütülmüştür.
+
+Lütfen ayarları (CTRL-ALT-K) yaptıysanız BOŞLUK tuşuna basarak başlayınız.

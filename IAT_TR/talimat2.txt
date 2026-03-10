@@ -1,0 +1,7 @@
+Göreceğiniz üzere yukarıdaki kategoriler değişti. 
+Aynı zamanda sınıflandırmanız gereken kelimeler de değişti. Fakat, kurallar aynı.
+Gösterilen kelime soldaki kategoriye uygunsa soldaki tuşa  (E tuşu); sağdaki kategoriye uygunsa sağdaki tuşa (U Tuşu) basınız.
+Kelimeler sadece bir kategoriye aittir. 
+Eğer bir hata yaparsanız ekranda X harfi gözükecektir. 
+Hatayı düzeltmek için diğer tuşa (Örn. “U” tuşuna bastıysanız “E” tuşuna) basmanız gerekmektedir.
+Olabildiğince HIZLI olunuz.

@@ -1,0 +1,4 @@
+Aynı 4 kategoriyi kullanarak sınıflandırmaya devam ediniz. Mümkün olduğunca HIZLI ve az hata yaparak devam ediniz.
+Kelime ve kategorilerin yeşil ve beyaz yazılması uygun kategoriyi bulmanıza yardım edebilir. 
+Sol tuş (E) ve Sağ tuşu (U) kategorilendirme için kullanınız, ve hata yaptığınızda diğer tuşa basınız.
+Olabildiğince HIZLI olunuz.
