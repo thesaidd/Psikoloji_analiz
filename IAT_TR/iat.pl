@@ -529,12 +529,12 @@ sub back{
 # 	$genderselect_print= decode('utf-8', $genderselect);
 	$timepassp = $timepass/1000;
 	$mw->bind('<Control-Alt-Key-k>' => sub{});
-	$num = $studentID % 2;
+	$num = ($studentID + 1) % 2;
 	print OUT "ID NO:\t$studentID ";
 	if ($num == 1) { 
-	print OUT '(TEK)', "\n";
+	print OUT '(CIFT)', "\n";
 	}elsif ($num == 0){
-		print OUT '(ÇiFT)', "\n";
+		print OUT '(TEK)', "\n";
 	}
 	print OUT "RUMUZ:\t$nickname\n";
 	print OUT "GRUP ID:\t$grupid\n";
@@ -547,9 +547,9 @@ sub back{
 	
 	print OUT1 "ID NO:\t$studentID ";
 	if ($num == 1) { 
-	print OUT1 '(TEK)', "\n";
+	print OUT1 '(CIFT)', "\n";
 	}elsif ($num == 0){
-		print OUT1 '(ÇiFT)', "\n";
+		print OUT1 '(TEK)', "\n";
 	}
 	print OUT1 "RUMUZ:\t$nickname\n";
 	print OUT1 "GRUP ID:\t$grupid\n";
@@ -1889,7 +1889,7 @@ if ($counter <=39){
 	destroy $top8;
 	$presented{$file} == 1;
 		if ($num == 1) { 
-	&toplevels15_0;
+	&toplevels20;
 	}elsif ($num == 0){
 	&toplevels9;
 	}
@@ -1959,7 +1959,7 @@ if ($counter <=39){
 	$presented{$file} == 1;
 	
 		if ($num == 1) { 
-	&toplevels15_0;
+	&toplevels20;
 	}elsif ($num == 0){
 	&toplevels9;
 	}
@@ -2013,7 +2013,7 @@ if ($counter <=39){
 	$presented{$file} == 1;
 	
 		if ($num == 1) { 
-	&toplevels15_0;
+	&toplevels20;
 	}elsif ($num == 0){
 	&toplevels9;
 	}
@@ -2057,7 +2057,7 @@ if ($counter <=39){
 	&toplevels9;
 	
 		if ($num == 1) { 
-	&toplevels15_0;
+	&toplevels20;
 	}elsif ($num == 0){
 	&toplevels9;
 	}
@@ -3458,7 +3458,7 @@ if ($counter <=39){
 			$mw ->update;
 	&toplevels1;
 	}elsif ($num == 0){
-	&toplevels15_0;
+	&toplevels20;
 	}
 }
 # 		     &toperescape1;
@@ -3531,7 +3531,7 @@ if ($counter <=39){
 			$mw ->update;
 	&toplevels1;
 	}elsif ($num == 0){
-	&toplevels15_0;
+	&toplevels20;
 	}
 }
 	
@@ -3587,7 +3587,7 @@ if ($counter <=39){
 			$mw ->update;
 	&toplevels1;
 	}elsif ($num == 0){
-	&toplevels15_0;
+	&toplevels20;
 	}
 }
 	}
@@ -3631,7 +3631,7 @@ if ($counter <=39){
 			$mw ->update; 
 	&toplevels1;
 	}elsif ($num == 0){
-	&toplevels15_0;
+	&toplevels20;
 	}
 }
 

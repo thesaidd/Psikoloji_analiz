@@ -9,7 +9,7 @@
 8	Harap
 9	Felaket
 10	Izdırap
-11	Yarammaz
+11	Yaramaz
 12	Korkunç
 13	İğrenç
 14	Şeytani
